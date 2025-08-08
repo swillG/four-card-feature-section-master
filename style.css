@@ -1,0 +1,191 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url(fonts/poppins/Poppins-ExtraLight.ttf) format(truetype);
+}
+
+@font-face {
+  font-family: "Poppins-2";
+  src: url(fonts/poppins/Poppins-Medium.ttf) format(truetype);
+}
+
+@font-face {
+  font-family: "Poppins-3";
+  src: url(fonts/poppins/Poppins-SemiBold.ttf) format(truetype);
+}
+
+p {
+  font-size: 15px;
+  font-family: "Poppins-2";
+  font-weight: 100;
+  color: hsl(212, 6%, 44%);
+}
+
+body {
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+}
+
+.upper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 32rem;
+}
+
+.upper p {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.lower {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.info-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.info-1,
+.team-builder,
+.karma,
+.info-3 {
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  height: 16rem;
+  width: 21rem;
+  padding: 1.5rem 3rem 1.5rem 1.5rem;
+  box-shadow: 0 10px 16px hsla(209, 49%, 59%, 0.2);
+  border-radius: 0.5rem;
+}
+
+.inf {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.inf p {
+  font-size: 13px;
+}
+
+h2 {
+  font-family: "Poppins";
+  font-weight: 200;
+  font-size: 2.26em;
+  color: hsl(212, 6%, 44%);
+}
+
+h3 {
+  font-family: "Poppins-2";
+  font-weight: 500;
+  color: hsl(234, 12%, 34%);
+}
+
+h1 {
+  font-family: "Poppins-2";
+  font-weight: bolder;
+  font-size: 2.2em;
+  color: hsl(234, 12%, 34%);
+}
+
+.info-1 {
+  border-top: 4.5px solid hsl(180, 62%, 55%);
+}
+
+.team-builder {
+  border-top: 4.5px solid hsl(0, 78%, 62%);
+}
+
+.karma {
+  border-top: 4.5px solid hsl(34, 97%, 64%);
+}
+
+.info-3 {
+  border-top: 4.5px solid hsl(212, 86%, 64%);
+}
+
+.img-cont {
+  height: 3.5rem;
+  width: 3.5rem;
+  margin-left: 14rem;
+}
+
+.img-cont img {
+  height: 100%;
+  width: 100%;
+}
+
+@media (min-width: 320px) and (max-width: 390px) {
+  .main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    padding: 1rem 0.5rem 1rem 0.5rem;
+    gap: 5rem;
+  }
+
+  .upper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 2rem 1.5rem 0 1.5rem;
+  }
+
+  .lower {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding-bottom: 3rem;
+  }
+
+  .info-1,
+  .team-builder,
+  .karma,
+  .info-3 {
+    padding: 1.5rem 4rem 1.5rem 1.5rem;
+  }
+
+  h1 {
+    font-family: "Poppins-2";
+    font-weight: bolder;
+    font-size: 1.5em;
+    color: hsl(234, 12%, 34%);
+  }
+
+  h2 {
+    font-family: "Poppins";
+    font-weight: 200;
+    font-size: 1.56em;
+    color: hsl(212, 6%, 44%);
+  }
+}
